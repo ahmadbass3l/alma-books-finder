@@ -1,0 +1,94 @@
+{
+  "last_updated": "2026-04-11T12:47:52.574501+00:00",
+  "total_count": 3,
+  "books": [
+    {
+      "id": "7b34f20f4b9c",
+      "title": "Alma and How She Got Her Name",
+      "author": "Juana Martinez-Neal",
+      "year": 2023,
+      "languages": [
+        "en"
+      ],
+      "subjects": [
+        "Juvenile Fiction",
+        "Juvenile Nonfiction"
+      ],
+      "description_en": "If you ask her, Alma Sofia Esperanza Jose Pura Candela has way too many names: six! How did such a small person wind up with such a large name? Alma turns to Daddy for an answer and learns of Sofia, the grandmother who loved books and flowers; Esperanza, the great-grandmother who longed to travel; Jose, the grandfather who was an artist; and other namesakes, too. As she hears the story of her name, Alma starts to think it might be a perfect fit after all - and realizes that she will one day have",
+      "description_de": "",
+      "cover_url": "https://books.google.com/books/content?id=0mC1EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "read_link": "http://books.google.com/books?id=0mC1EAAAQBAJ&printsec=frontcover&dq=Alma+children+book&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "read_link_lang": "en",
+      "source": "Google Books",
+      "source_url": "http://books.google.com/books?id=0mC1EAAAQBAJ&dq=Alma+children+book&hl=&as_pt=BOOKS&source=gbs_api",
+      "identifiers": {
+        "google_books_id": "0mC1EAAAQBAJ",
+        "isbn_13": [
+          "9781536220438"
+        ],
+        "isbn_10": [
+          "1536220434"
+        ]
+      },
+      "type": "children"
+    },
+    {
+      "id": "e1c91029ff4d",
+      "title": "Alma",
+      "author": "David McMacken",
+      "year": 2009,
+      "languages": [
+        "en"
+      ],
+      "subjects": [
+        "History"
+      ],
+      "description_en": "Ralph Ely, founder of Alma, selected 10 acres of old forest on the bank of the Pine River in 1853. In this central-Michigan wilderness, he built a log cabin, a log store, and two steam-powered mills--a sawmill and a gristmill. At first, his growing settlement was called Elyton, but within a few years, it was renamed Alma, memorializing a battle in the Crimean War. Alma was energized by the acquisition of millionaire lumberman and entrepreneur Ammi W. Wright, who poured his resources into the tow",
+      "description_de": "",
+      "cover_url": "https://books.google.com/books/content?id=kEngoCKJQoMC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+      "read_link": "http://books.google.com/books?id=kEngoCKJQoMC&pg=PA67&dq=Alma&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "read_link_lang": "en",
+      "source": "Google Books",
+      "source_url": "http://books.google.com/books?id=kEngoCKJQoMC&dq=Alma&hl=&as_pt=BOOKS&source=gbs_api",
+      "identifiers": {
+        "google_books_id": "kEngoCKJQoMC",
+        "isbn_13": [
+          "9780738561257"
+        ],
+        "isbn_10": [
+          "0738561258"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "1d14954ceacb",
+      "title": "Alma Flor Ada and You",
+      "author": "Alma Flor Ada",
+      "year": 2006,
+      "languages": [
+        "en"
+      ],
+      "subjects": [
+        "Biography & Autobiography"
+      ],
+      "description_en": "Following up on the first volume featuring prolific author Alma Flor Ada, this second volume offers further insight into her life and writing. Here, the author discusses her work as a poet, dramatist, writer of memoir, reteller of folktales and legends for children, and translator. She discusses her collaborative work and the processes involved in working with illustrators, songwriters, and co-author Isabel Campoy. Her work as a translator and promoter of Spanish and English books for all childr",
+      "description_de": "",
+      "cover_url": "https://books.google.com/books/content?id=4UpXAAAAYAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+      "read_link": "http://books.google.com/books?id=4UpXAAAAYAAJ&q=Alma+picture+book&dq=Alma+picture+book&hl=&as_pt=BOOKS&cd=16&source=gbs_api",
+      "read_link_lang": "en",
+      "source": "Google Books",
+      "source_url": "http://books.google.com/books?id=4UpXAAAAYAAJ&dq=Alma+picture+book&hl=&as_pt=BOOKS&source=gbs_api",
+      "identifiers": {
+        "google_books_id": "4UpXAAAAYAAJ",
+        "isbn_13": [
+          "9781591582281"
+        ],
+        "isbn_10": [
+          "1591582288"
+        ]
+      },
+      "type": "book"
+    }
+  ]
+}

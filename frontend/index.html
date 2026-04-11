@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alma Books Finder – Bücher mit der Hauptfigur Alma</title>
+  <meta name="description" content="Automatisch gepflegte Sammlung von Büchern, Kinderbüchern und Kurzgeschichten, in denen Alma die Hauptfigur ist." />
+
+  <!-- Fonts -->
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&f[]=erode@400,500,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav-inner">
+      <a href="#" class="logo" aria-label="Alma Books Finder">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="3" y="6" width="18" height="22" rx="2" stroke="var(--color-accent)" stroke-width="1.5" fill="none"/>
+          <rect x="11" y="4" width="18" height="22" rx="2" stroke="currentColor" stroke-width="1.5" fill="var(--color-surface)" opacity="0.8"/>
+          <line x1="15" y1="10" x2="25" y2="10" stroke="var(--color-accent)" stroke-width="1.2" stroke-linecap="round"/>
+          <line x1="15" y1="14" x2="23" y2="14" stroke="currentColor" stroke-width="0.8" stroke-linecap="round" opacity="0.4"/>
+          <line x1="15" y1="17" x2="25" y2="17" stroke="currentColor" stroke-width="0.8" stroke-linecap="round" opacity="0.4"/>
+          <line x1="15" y1="20" x2="21" y2="20" stroke="currentColor" stroke-width="0.8" stroke-linecap="round" opacity="0.4"/>
+        </svg>
+        <span class="logo-text">Alma Books</span>
+      </a>
+      <div class="nav-right">
+        <span class="book-count" id="bookCount" aria-live="polite"></span>
+        <button class="theme-toggle" data-theme-toggle aria-label="Darkmode umschalten">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <h1 class="hero-title">Bücher mit <span class="accent">Alma</span></h1>
+      <p class="hero-desc">
+        Automatisch gepflegte Sammlung von Büchern, Kinderbüchern und Kurzgeschichten,
+        in denen Alma die Hauptfigur ist. Die Datenbank wird monatlich aktualisiert.
+      </p>
+      <div class="last-updated" id="lastUpdated"></div>
+    </section>
+
+    <!-- Controls -->
+    <section class="controls">
+      <div class="controls-inner">
+        <div class="search-wrap">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <input type="search" id="searchInput" class="search-input" placeholder="Suche nach Titel, Autor oder Thema..." aria-label="Bücher durchsuchen" />
+        </div>
+        <div class="filter-group">
+          <label class="filter-label" for="typeFilter">Typ:</label>
+          <select id="typeFilter" class="filter-select">
+            <option value="">Alle</option>
+            <option value="children">Kinderbuch</option>
+            <option value="novel">Roman</option>
+            <option value="short_story">Kurzgeschichte</option>
+            <option value="poetry">Gedicht</option>
+            <option value="article">Artikel</option>
+            <option value="book">Buch</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label class="filter-label" for="langFilter">Sprache:</label>
+          <select id="langFilter" class="filter-select">
+            <option value="">Alle</option>
+            <option value="de">Deutsch</option>
+            <option value="en">Englisch</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label class="filter-label" for="sortSelect">Sortierung:</label>
+          <select id="sortSelect" class="filter-select">
+            <option value="newest">Neueste zuerst</option>
+            <option value="oldest">Älteste zuerst</option>
+            <option value="title">Titel A–Z</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book Grid -->
+    <section class="books-section">
+      <div class="books-grid" id="booksGrid">
+        <!-- Filled by JavaScript -->
+      </div>
+      <div class="empty-state" id="emptyState" hidden>
+        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="var(--color-text-faint)" stroke-width="1.5">
+          <rect x="8" y="4" width="32" height="40" rx="3"/>
+          <line x1="16" y1="14" x2="32" y2="14"/>
+          <line x1="16" y1="20" x2="28" y2="20"/>
+          <line x1="16" y1="26" x2="30" y2="26"/>
+          <path d="M16 34 L32 34" stroke-dasharray="3 2"/>
+        </svg>
+        <p>Keine Bücher gefunden, die zu deiner Suche passen.</p>
+      </div>
+      <div class="loading-state" id="loadingState">
+        <div class="spinner"></div>
+        <p>Bücher werden geladen...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>
+        Daten aus <a href="https://openlibrary.org" target="_blank" rel="noopener">Open Library</a>,
+        <a href="https://books.google.com" target="_blank" rel="noopener">Google Books</a> und
+        <a href="https://www.gutenberg.org" target="_blank" rel="noopener">Project Gutenberg</a>.
+        Monatlich automatisch aktualisiert via GitHub Actions.
+      </p>
+      <p>
+        <a href="https://github.com/ahmadbass3l/alma-books-finder" target="_blank" rel="noopener">Quellcode auf GitHub</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
