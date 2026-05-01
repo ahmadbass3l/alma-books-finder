@@ -1,33 +1,72 @@
 {
-  "last_updated": "2026-04-11T12:52:16.279635+00:00",
-  "total_count": 3,
+  "last_updated": "2026-05-01T08:09:08.279854+00:00",
+  "total_count": 6,
   "books": [
     {
-      "id": "7b34f20f4b9c",
-      "title": "Alma and How She Got Her Name",
-      "author": "Juana Martinez-Neal",
-      "year": 2023,
+      "id": "d06ade81b017",
+      "title": "Alma Presses Play",
+      "author": "Tina Cane",
+      "year": 2021,
       "languages": [
+        "eng"
+      ],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/11150133-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL24520311W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL24520311W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL24520311W",
+        "isbn_13": [
+          "9780593121153"
+        ],
+        "isbn_10": [
+          "0593121147"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "7b34f20f4b9c",
+      "title": "Alma and how she got her name",
+      "author": "Juana Martinez-Neal",
+      "year": 2018,
+      "languages": [
+        "eng",
+        "spa",
         "en"
       ],
       "subjects": [
+        "JUVENILE FICTION / Social Themes / Self-Esteem & Self-Reliance",
+        "JUVENILE FICTION / Family / Multigenerational",
+        "JUVENILE FICTION / People & Places / Caribbean & Latin America",
+        "Names, Personal -- Fiction",
+        "Families -- Fiction",
+        "Fiction",
+        "Caribbean & Latin America",
+        "People & Places",
+        "Personal Names",
+        "Families",
         "Juvenile Fiction",
         "Juvenile Nonfiction"
       ],
-      "description_en": "If you ask her, Alma Sofia Esperanza Jose Pura Candela has way too many names: six! How did such a small person wind up with such a large name? Alma turns to Daddy for an answer and learns of Sofia, the grandmother who loved books and flowers; Esperanza, the great-grandmother who longed to travel; Jose, the grandfather who was an artist; and other namesakes, too. As she hears the story of her name, Alma starts to think it might be a perfect fit after all - and realizes that she will one day have",
+      "description_en": "When Alma Sofia Esperanza José Pura Candela asks her father why she has so many names, she hears the story of her name and learns about her grandparents.",
       "description_de": "",
-      "cover_url": "https://books.google.com/books/content?id=0mC1EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
-      "read_link": "http://books.google.com/books?id=0mC1EAAAQBAJ&printsec=frontcover&dq=Alma+children+book&hl=&as_pt=BOOKS&cd=1&source=gbs_api",
+      "cover_url": "https://covers.openlibrary.org/b/id/12040816-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL19668294W",
       "read_link_lang": "en",
-      "source": "Google Books",
-      "source_url": "http://books.google.com/books?id=0mC1EAAAQBAJ&dq=Alma+children+book&hl=&as_pt=BOOKS&source=gbs_api",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL19668294W",
       "identifiers": {
-        "google_books_id": "0mC1EAAAQBAJ",
+        "openlibrary_key": "/works/OL19668294W",
         "isbn_13": [
-          "9781536220438"
+          "9781974974825"
         ],
         "isbn_10": [
-          "1536220434"
+          "1536205303"
         ]
       },
       "type": "children"
@@ -89,6 +128,63 @@
         ]
       },
       "type": "book"
+    },
+    {
+      "id": "36e6d4f7dae6",
+      "title": "Ann Alma Children's Library 2-Book Bundle",
+      "author": "Ann Alma",
+      "year": 2016,
+      "languages": [
+        "eng"
+      ],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "",
+      "read_link": "https://openlibrary.org/works/OL21587970W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL21587970W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL21587970W",
+        "isbn_13": [
+          "9781459736351"
+        ],
+        "isbn_10": [
+          "1459736354"
+        ]
+      },
+      "type": "children"
+    },
+    {
+      "id": "c575e133f692",
+      "title": "Appointment at Alma",
+      "author": "Jack Bode",
+      "year": 2005,
+      "languages": [
+        "eng"
+      ],
+      "subjects": [
+        "Barry Masters (Fictitious character)",
+        "Fiction"
+      ],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "",
+      "read_link": "https://openlibrary.org/works/OL6077451W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL6077451W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL6077451W",
+        "isbn_13": [
+          "9781894183673"
+        ],
+        "isbn_10": [
+          "1894183673"
+        ]
+      },
+      "type": "novel"
     }
   ]
 }
