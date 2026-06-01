@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-05-01T08:09:08.279854+00:00",
-  "total_count": 6,
+  "last_updated": "2026-06-01T11:27:48.821602+00:00",
+  "total_count": 24,
   "books": [
     {
       "id": "d06ade81b017",
@@ -30,13 +30,130 @@
       "type": "book"
     },
     {
+      "id": "66f14b2e6ccf",
+      "title": "El juego del alma",
+      "author": "Javier Castillo",
+      "year": 2021,
+      "languages": [
+        "eng",
+        "spa"
+      ],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/10724295-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL24244595W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL24244595W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL24244595W",
+        "isbn_13": [
+          "9781644733738"
+        ],
+        "isbn_10": [
+          "1644738775"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "6df826637215",
+      "title": "Muchos cuerpos, una misma alma",
+      "author": "Brian Weiss, Carlos Mayor Ortega;",
+      "year": 2021,
+      "languages": [],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/11310320-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL24632194W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL24632194W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL24632194W",
+        "isbn_13": [
+          "9788490706817"
+        ],
+        "isbn_10": [
+          "8490706816"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "69197767e182",
+      "title": "Mujeres del alma mía",
+      "author": "Isabel Allende",
+      "year": 2020,
+      "languages": [
+        "eng",
+        "spa"
+      ],
+      "subjects": [
+        "Allende, isabel, 1942-",
+        "Feminism",
+        "Women, social conditions",
+        "Self-actualization (Psychology) in women",
+        "Feminists",
+        "SOCIAL SCIENCE / Feminism & Feminist Theory",
+        "BIOGRAPHY & AUTOBIOGRAPHY / Personal Memoirs",
+        "SOCIAL SCIENCE / Gender Studies"
+      ],
+      "description_en": "The author describes her lifelong commitment to feminism in a meditation on what it means to be a woman, discussing progress within the movement in her lifetime, what remains to be done, and how to move forward in the future.",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/10637581-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL22025491W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL22025491W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL22025491W",
+        "isbn_13": [
+          "9788466359276"
+        ],
+        "isbn_10": [
+          "8466359273"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "b10afc642c83",
+      "title": "Villanos. Pobre Alma en Desgracia. Úrsula",
+      "author": "Disney Disney",
+      "year": 2019,
+      "languages": [
+        "spa"
+      ],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/13845105-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL27475650W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL27475650W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL27475650W",
+        "isbn_13": [
+          "9786070757297"
+        ],
+        "isbn_10": [
+          "6070757297"
+        ]
+      },
+      "type": "book"
+    },
+    {
       "id": "7b34f20f4b9c",
       "title": "Alma and how she got her name",
       "author": "Juana Martinez-Neal",
       "year": 2018,
       "languages": [
-        "eng",
         "spa",
+        "eng",
         "en"
       ],
       "subjects": [
@@ -63,13 +180,121 @@
       "identifiers": {
         "openlibrary_key": "/works/OL19668294W",
         "isbn_13": [
-          "9781974974825"
+          "9781536205312"
         ],
         "isbn_10": [
-          "1536205303"
+          "1536220434"
         ]
       },
       "type": "children"
+    },
+    {
+      "id": "d16d48fac3d4",
+      "title": "La liberación del alma",
+      "author": "Michael A. Singer, Jorge Viñes Roig",
+      "year": 2014,
+      "languages": [],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/13481951-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL34756265W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL34756265W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL34756265W",
+        "isbn_13": [
+          "9788484455110"
+        ],
+        "isbn_10": [
+          "8484455114"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "59ddcf221f98",
+      "title": "La voz de tu alma",
+      "author": "Laín García Calvo",
+      "year": 2014,
+      "languages": [],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/10188696-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL20869547W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL20869547W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL20869547W",
+        "isbn_13": [
+          "9788461716098"
+        ],
+        "isbn_10": [
+          "8461716094"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "54716b82ba32",
+      "title": "La Voz de tu Alma",
+      "author": "Lain García Calvo",
+      "year": 2013,
+      "languages": [],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/10840402-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL24321405W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL24321405W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL24321405W",
+        "isbn_13": [
+          "9781533338570"
+        ],
+        "isbn_10": [
+          "8412339487"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "59bc59ff3ab9",
+      "title": "El Plan de Tu Alma",
+      "author": "Robert Schwartz",
+      "year": 2011,
+      "languages": [],
+      "subjects": [
+        "Suffering",
+        "Case studies",
+        "Alma",
+        "Sufrimiento",
+        "Análisis de casos",
+        "Aspectos psíquicos",
+        "Pre-existence"
+      ],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/7801829-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL17550103W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL17550103W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL17550103W",
+        "isbn_13": [
+          "9788478087525"
+        ],
+        "isbn_10": [
+          "8478087524"
+        ]
+      },
+      "type": "book"
     },
     {
       "id": "e1c91029ff4d",
@@ -130,6 +355,202 @@
       "type": "book"
     },
     {
+      "id": "8583897883bc",
+      "title": "Inés del alma mía",
+      "author": "Isabel Allende",
+      "year": 2006,
+      "languages": [
+        "gre",
+        "ger",
+        "eng",
+        "spa",
+        "fre"
+      ],
+      "subjects": [
+        "Fiction",
+        "Historical fiction",
+        "History",
+        "Historia",
+        "Ficción",
+        "Man-woman relationships",
+        "Conquerors",
+        "Sixteenth century",
+        "Chile",
+        "Novela"
+      ],
+      "description_en": "\"Born into a poor family in Spain, Inés, a seamstress, finds herself condemned to a life of hard work without reward or hope for the future. It is the sixteenth century, the beginning of the Spanish conquest of the Americas, and when her shiftless husband disappears to the New World. Inés uses the opportunity to search for him as an excuse to flee her stifling homeland and seek adventure. After her treacherous journey takes her to Peru, she learns that her husband has died in battle. Soon she be",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/46892-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL1905356W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL1905356W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL1905356W",
+        "isbn_13": [
+          "9788483464427"
+        ],
+        "isbn_10": [
+          "2246722918"
+        ]
+      },
+      "type": "novel"
+    },
+    {
+      "id": "948ff1154208",
+      "title": "Alma Winklegrin's Lower Denture Is Missing",
+      "author": "R. R. Roper",
+      "year": 2003,
+      "languages": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction, short stories (single author)",
+        "Fiction, humorous, general"
+      ],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/1298987-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL8151415W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL8151415W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL8151415W",
+        "isbn_13": [
+          "9780595293667"
+        ],
+        "isbn_10": [
+          "0595293662"
+        ]
+      },
+      "type": "short_story"
+    },
+    {
+      "id": "9426bd3dcb59",
+      "title": "Ela, maldita alma",
+      "author": "Manuel Rivas",
+      "year": 1999,
+      "languages": [
+        "glg",
+        "spa"
+      ],
+      "subjects": [
+        "Spanish Short stories",
+        "Spanish fiction"
+      ],
+      "description_en": "The protagonist of each of the stories in this new collection is the soul in one of its various guises: a loaf of bread, a parrot, a swarm of bees, and an electric guitar. The stories are a current, simple, ironic, and surprising response to the eternal search for the location of the soul.",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/4536363-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL987492W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL987492W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL987492W",
+        "isbn_13": [
+          "9788420442020"
+        ],
+        "isbn_10": [
+          "842044202X"
+        ]
+      },
+      "type": "short_story"
+    },
+    {
+      "id": "803f3a04648a",
+      "title": "El Alma Al Diablo",
+      "author": "Marcelo Birmajer, Marcelo Berjaner",
+      "year": 1994,
+      "languages": [
+        "spa"
+      ],
+      "subjects": [
+        "Ficción",
+        "Jews",
+        "Judíos",
+        "Fiction",
+        "Fiction - General",
+        "Social Issues - Emotions & Feelings",
+        "Juvenile Fiction",
+        "Spanish: Grades 4-7"
+      ],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/3350636-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL2114599W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL2114599W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL2114599W",
+        "isbn_13": [
+          "9789580443858"
+        ],
+        "isbn_10": [
+          "9580443858"
+        ]
+      },
+      "type": "children"
+    },
+    {
+      "id": "293832c74f94",
+      "title": "Kintsugi para el Alma",
+      "author": "Lesslie POLINESIA",
+      "year": 2024,
+      "languages": [
+        "spa"
+      ],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "",
+      "read_link": "https://openlibrary.org/works/OL37769496W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL37769496W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL37769496W",
+        "isbn_13": [
+          "9786073838092"
+        ],
+        "isbn_10": [
+          "6073838093"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "ccf261c3f70b",
+      "title": "Bucear en su alma",
+      "author": "Juan Mihovilovich Hernández",
+      "year": 2018,
+      "languages": [
+        "spa"
+      ],
+      "subjects": [
+        "Chilean Short stories",
+        "Chilean fiction"
+      ],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "",
+      "read_link": "https://openlibrary.org/works/OL32473147W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL32473147W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL32473147W",
+        "isbn_13": [
+          "9789568865467"
+        ],
+        "isbn_10": [
+          "9568865462"
+        ]
+      },
+      "type": "short_story"
+    },
+    {
       "id": "36e6d4f7dae6",
       "title": "Ann Alma Children's Library 2-Book Bundle",
       "author": "Ann Alma",
@@ -155,6 +576,114 @@
         ]
       },
       "type": "children"
+    },
+    {
+      "id": "7be0550b6df8",
+      "title": "Cascaritas del alma",
+      "author": "Mirta Zago",
+      "year": 2016,
+      "languages": [
+        "spa"
+      ],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "",
+      "read_link": "https://openlibrary.org/works/OL43257893W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL43257893W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL43257893W",
+        "isbn_13": [
+          "9789505135882"
+        ],
+        "isbn_10": [
+          "9505135882"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "6f748ee8fc10",
+      "title": "Grietas en el Alma",
+      "author": "Viviana Rojo Sitton",
+      "year": 2016,
+      "languages": [
+        "spa"
+      ],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "",
+      "read_link": "https://openlibrary.org/works/OL29102952W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL29102952W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL29102952W",
+        "isbn_13": [
+          "9781365365683"
+        ],
+        "isbn_10": [
+          "1365365689"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "e51af09411f4",
+      "title": "Alma alegre",
+      "author": "Luiz Potyguar",
+      "year": 2015,
+      "languages": [
+        "por"
+      ],
+      "subjects": [
+        "Brazilian Short stories",
+        "Brazilian Humorous stories",
+        "Brazilian literature"
+      ],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "",
+      "read_link": "https://openlibrary.org/works/OL32556047W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL32556047W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL32556047W",
+        "isbn_13": [],
+        "isbn_10": []
+      },
+      "type": "short_story"
+    },
+    {
+      "id": "f3fa6c80ce47",
+      "title": "El fantasma de Alma Rosa",
+      "author": "Mario Roberto Sánchez Nin",
+      "year": 2015,
+      "languages": [
+        "spa"
+      ],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "",
+      "read_link": "https://openlibrary.org/works/OL32743496W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL32743496W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL32743496W",
+        "isbn_13": [
+          "9789945600032"
+        ],
+        "isbn_10": [
+          "9945600036"
+        ]
+      },
+      "type": "book"
     },
     {
       "id": "c575e133f692",
