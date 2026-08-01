@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-07-01T09:39:09.647362+00:00",
-  "total_count": 24,
+  "last_updated": "2026-08-01T08:13:50.490028+00:00",
+  "total_count": 25,
   "books": [
     {
       "id": "d06ade81b017",
@@ -111,10 +111,10 @@
       "identifiers": {
         "openlibrary_key": "/works/OL22025491W",
         "isbn_13": [
-          "9788466359276"
+          "9788401023668"
         ],
         "isbn_10": [
-          "8466359273"
+          "0593401433"
         ]
       },
       "type": "book"
@@ -388,10 +388,10 @@
       "identifiers": {
         "openlibrary_key": "/works/OL1905356W",
         "isbn_13": [
-          "9788483464427"
+          "9780063021754"
         ],
         "isbn_10": [
-          "2246722918"
+          "9707809019"
         ]
       },
       "type": "novel"
@@ -489,6 +489,45 @@
         ],
         "isbn_10": [
           "9580443858"
+        ]
+      },
+      "type": "children"
+    },
+    {
+      "id": "a6d7fc007996",
+      "title": "El pájaro del alma - 1. edición",
+      "author": "Michal Snunit, Mijal Snunit, Flaminia Cohen Tuval",
+      "year": 1993,
+      "languages": [
+        "eng",
+        "spa"
+      ],
+      "subjects": [
+        "Emotions -- Fiction.",
+        "Behavior -- Fiction.",
+        "Emociones -- Ficción juvenil.",
+        "Conducta -- Ficción juvenil.",
+        "Literary",
+        "Fiction",
+        "Children's Books/Ages 4-8 Fiction",
+        "Interactive Adventure",
+        "Children's 4-8",
+        "Birds"
+      ],
+      "description_en": "Inside each of us is a soul bird that expresses our feelings and should be listened to and appreciated.",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/12767648-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL17917178W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL17917178W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL17917178W",
+        "isbn_13": [
+          "9789681640590"
+        ],
+        "isbn_10": [
+          "9681640594"
         ]
       },
       "type": "children"
