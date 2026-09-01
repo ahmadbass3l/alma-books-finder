@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-08-01T08:13:50.490028+00:00",
-  "total_count": 25,
+  "last_updated": "2026-09-01T11:01:40.124853+00:00",
+  "total_count": 26,
   "books": [
     {
       "id": "d06ade81b017",
@@ -183,7 +183,7 @@
           "9781536205312"
         ],
         "isbn_10": [
-          "1536220434"
+          "1536220426"
         ]
       },
       "type": "children"
@@ -452,7 +452,7 @@
           "9788420442020"
         ],
         "isbn_10": [
-          "842044202X"
+          "848288283X"
         ]
       },
       "type": "short_story"
@@ -723,6 +723,37 @@
         ]
       },
       "type": "book"
+    },
+    {
+      "id": "11da63d66173",
+      "title": "A alma encantadora das ruas",
+      "author": "João do Rio",
+      "year": 2008,
+      "languages": [
+        "por"
+      ],
+      "subjects": [
+        "Portuguese Short stories",
+        "Brazilian Short stories",
+        "Fiction"
+      ],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "",
+      "read_link": "https://openlibrary.org/works/OL19930109W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL19930109W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL19930109W",
+        "isbn_13": [
+          "9788535911978"
+        ],
+        "isbn_10": [
+          "8535911979"
+        ]
+      },
+      "type": "short_story"
     },
     {
       "id": "c575e133f692",
