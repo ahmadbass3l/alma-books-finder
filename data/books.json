@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-09-01T11:01:40.124853+00:00",
-  "total_count": 26,
+  "last_updated": "2026-10-01T12:20:29.925227+00:00",
+  "total_count": 29,
   "books": [
     {
       "id": "d06ade81b017",
@@ -35,8 +35,8 @@
       "author": "Javier Castillo",
       "year": 2021,
       "languages": [
-        "eng",
-        "spa"
+        "spa",
+        "eng"
       ],
       "subjects": [],
       "description_en": "",
@@ -49,10 +49,10 @@
       "identifiers": {
         "openlibrary_key": "/works/OL24244595W",
         "isbn_13": [
-          "9781644733738"
+          "9781405960908"
         ],
         "isbn_10": [
-          "1644738775"
+          "1405960906"
         ]
       },
       "type": "book"
@@ -88,8 +88,8 @@
       "author": "Isabel Allende",
       "year": 2020,
       "languages": [
-        "eng",
-        "spa"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Allende, isabel, 1942-",
@@ -111,10 +111,10 @@
       "identifiers": {
         "openlibrary_key": "/works/OL22025491W",
         "isbn_13": [
-          "9788401023668"
+          "9780593355633"
         ],
         "isbn_10": [
-          "0593401433"
+          "8466359273"
         ]
       },
       "type": "book"
@@ -258,7 +258,7 @@
           "9781533338570"
         ],
         "isbn_10": [
-          "8412339487"
+          "1533338574"
         ]
       },
       "type": "book"
@@ -360,11 +360,11 @@
       "author": "Isabel Allende",
       "year": 2006,
       "languages": [
-        "gre",
-        "ger",
-        "eng",
         "spa",
-        "fre"
+        "gre",
+        "fre",
+        "ger",
+        "eng"
       ],
       "subjects": [
         "Fiction",
@@ -388,10 +388,10 @@
       "identifiers": {
         "openlibrary_key": "/works/OL1905356W",
         "isbn_13": [
-          "9780063021754"
+          "9788466357609"
         ],
         "isbn_10": [
-          "9707809019"
+          "006116156X"
         ]
       },
       "type": "novel"
@@ -485,10 +485,10 @@
       "identifiers": {
         "openlibrary_key": "/works/OL2114599W",
         "isbn_13": [
-          "9789580443858"
+          "9789580429012"
         ],
         "isbn_10": [
-          "9580443858"
+          "9580429014"
         ]
       },
       "type": "children"
@@ -533,6 +533,38 @@
       "type": "children"
     },
     {
+      "id": "54e16789037c",
+      "title": "El asiento del alma",
+      "author": "Gary Zukav",
+      "year": null,
+      "languages": [
+        "und"
+      ],
+      "subjects": [
+        "New Age movement",
+        "Movimiento de la Edad Nueva",
+        "Vida espiritual",
+        "Spiritual life"
+      ],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "https://covers.openlibrary.org/b/id/12834168-M.jpg",
+      "read_link": "https://openlibrary.org/works/OL19400365W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL19400365W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL19400365W",
+        "isbn_13": [
+          "9788497774642"
+        ],
+        "isbn_10": [
+          "8497774647"
+        ]
+      },
+      "type": "book"
+    },
+    {
       "id": "293832c74f94",
       "title": "Kintsugi para el Alma",
       "author": "Lesslie POLINESIA",
@@ -555,6 +587,33 @@
         ],
         "isbn_10": [
           "6073838093"
+        ]
+      },
+      "type": "book"
+    },
+    {
+      "id": "aacf1c787a08",
+      "title": "El alma de los objetos",
+      "author": "Ramón Gómez de la Serna, Rafael Cabañas Alamán",
+      "year": 2019,
+      "languages": [
+        "spa"
+      ],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "",
+      "read_link": "https://openlibrary.org/works/OL45990009W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL45990009W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL45990009W",
+        "isbn_13": [
+          "9788417315948"
+        ],
+        "isbn_10": [
+          "8417315942"
         ]
       },
       "type": "book"
@@ -784,6 +843,29 @@
         ]
       },
       "type": "novel"
+    },
+    {
+      "id": "a60b3f8d8d46",
+      "title": "El alma de la toga",
+      "author": "Angel Ossorio y Gallardo",
+      "year": 1929,
+      "languages": [
+        "spa"
+      ],
+      "subjects": [],
+      "description_en": "",
+      "description_de": "",
+      "cover_url": "",
+      "read_link": "https://openlibrary.org/works/OL4355998W",
+      "read_link_lang": "en",
+      "source": "Open Library",
+      "source_url": "https://openlibrary.org/works/OL4355998W",
+      "identifiers": {
+        "openlibrary_key": "/works/OL4355998W",
+        "isbn_13": [],
+        "isbn_10": []
+      },
+      "type": "book"
     }
   ]
 }
