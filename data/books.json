@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-01T12:36:14.849964+00:00",
+  "last_updated": "2026-12-02T01:05:52.244819+00:00",
   "total_count": 29,
   "books": [
     {
@@ -157,7 +157,6 @@
         "en"
       ],
       "subjects": [
-        "JUVENILE FICTION / Social Themes / Self-Esteem & Self-Reliance",
         "JUVENILE FICTION / Family / Multigenerational",
         "JUVENILE FICTION / People & Places / Caribbean & Latin America",
         "Names, Personal -- Fiction",
@@ -167,6 +166,8 @@
         "People & Places",
         "Personal Names",
         "Families",
+        "Self-Esteem & Self-Reliance",
+        "JUVENILE FICTION / Social Themes / Self-Esteem & Self-Reliance",
         "Juvenile Fiction",
         "Juvenile Nonfiction"
       ],
@@ -180,10 +181,10 @@
       "identifiers": {
         "openlibrary_key": "/works/OL19668294W",
         "isbn_13": [
-          "9781536205312"
+          "9781536220421"
         ],
         "isbn_10": [
-          "1536220426"
+          "1974974820"
         ]
       },
       "type": "children"
@@ -360,11 +361,11 @@
       "author": "Isabel Allende",
       "year": 2006,
       "languages": [
-        "spa",
-        "gre",
         "fre",
         "ger",
-        "eng"
+        "spa",
+        "eng",
+        "gre"
       ],
       "subjects": [
         "Fiction",
@@ -388,10 +389,10 @@
       "identifiers": {
         "openlibrary_key": "/works/OL1905356W",
         "isbn_13": [
-          "9788466357609"
+          "9788483464427"
         ],
         "isbn_10": [
-          "006116156X"
+          "0739482904"
         ]
       },
       "type": "novel"
