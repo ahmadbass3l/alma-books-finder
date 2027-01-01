@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T01:05:52.244819+00:00",
+  "last_updated": "2027-01-01T14:29:15.639277+00:00",
   "total_count": 29,
   "books": [
     {
@@ -35,8 +35,8 @@
       "author": "Javier Castillo",
       "year": 2021,
       "languages": [
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [],
       "description_en": "",
@@ -52,7 +52,7 @@
           "9781405960908"
         ],
         "isbn_10": [
-          "1405960906"
+          "1644733730"
         ]
       },
       "type": "book"
@@ -152,8 +152,8 @@
       "author": "Juana Martinez-Neal",
       "year": 2018,
       "languages": [
-        "spa",
         "eng",
+        "spa",
         "en"
       ],
       "subjects": [
@@ -181,10 +181,10 @@
       "identifiers": {
         "openlibrary_key": "/works/OL19668294W",
         "isbn_13": [
-          "9781536220421"
+          "9781536220438"
         ],
         "isbn_10": [
-          "1974974820"
+          "1536481548"
         ]
       },
       "type": "children"
@@ -362,9 +362,9 @@
       "year": 2006,
       "languages": [
         "fre",
+        "eng",
         "ger",
         "spa",
-        "eng",
         "gre"
       ],
       "subjects": [
@@ -389,10 +389,10 @@
       "identifiers": {
         "openlibrary_key": "/works/OL1905356W",
         "isbn_13": [
-          "9788483464427"
+          "9789875664524"
         ],
         "isbn_10": [
-          "0739482904"
+          "9500727617"
         ]
       },
       "type": "novel"
